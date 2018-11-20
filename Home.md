@@ -5,4 +5,4 @@ Heka spins up a temporary SSH server on a specified port and logs all SSH connec
 ## Wiki:
  * Instructions for use
  * Requirements
- * Disclaimer
+ * [Disclaimer](https://github.com/apacketofsweets/Heka/wiki/Disclaimer)
