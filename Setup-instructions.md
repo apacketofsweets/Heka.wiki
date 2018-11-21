@@ -8,7 +8,7 @@ Before being run, SSH keys will need to be generated and saved in the folder tha
 
 2. `ssh-keygen -t rsa -f server.key`
 
-Heka looks expects you to have _server.key_ and _server.pub_ SSH keys in the folder its located in. By default, that ssh-keygen will name the public key _server.key.pub_ so to keep things simple it'll be a good idea to rename it:
+Heka expects you to have _server.key_ and _server.pub_ SSH keys in the folder its located in. By default, that ssh-keygen will name the public key _server.key.pub_ so to keep things simple it'll be a good idea to rename it:
 
 3. `mv server.key.pub server.pub`
 
